@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omar Kamal — UI/UX Designer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-ok">OK</span>
+        <span class="logo-dot"></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About me</a></li>
+        <li><a href="#portfolio" class="nav-link" data-section="portfolio">Portfolio</a></li>
+        <li><a href="#contact" class="nav-link nav-cta" data-section="contact">Contact me</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="home">
+    <div class="hero-bg-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <p class="hero-eyebrow reveal-up" style="--d:0.1s">DESIGNING FOR HUMAN</p>
+
+    <div class="hero-name-block">
+      <h1 class="hero-name">
+        <span class="line reveal-up" style="--d:0.25s">Omar</span>
+        <span class="line reveal-up" style="--d:0.4s">Kamal</span>
+      </h1>
+      <div class="hero-avatar reveal-scale" style="--d:0.55s">
+        <div class="avatar-ring"></div>
+        <div class="avatar-photo">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#c9a84c;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#8b6914;stop-opacity:1" />
+              </linearGradient>
+            </defs>
+            <circle cx="100" cy="100" r="100" fill="#1a1a1a"/>
+            <circle cx="100" cy="82" r="38" fill="url(#avatarGrad)" opacity="0.9"/>
+            <ellipse cx="100" cy="175" rx="60" ry="45" fill="url(#avatarGrad)" opacity="0.7"/>
+            <text x="100" y="115" text-anchor="middle" font-size="48" fill="#fff" font-family="Syne" font-weight="800" opacity="0.15">OK</text>
+          </svg>
+        </div>
+        <div class="avatar-badge">UI/UX</div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-text reveal-up" style="--d:0.6s">
+      <div class="marquee-track">
+        <span>DESIGNING FOR HUMAN &nbsp;·&nbsp; BUILDING FOR BRAND &nbsp;·&nbsp; CRAFTING EXPERIENCES &nbsp;·&nbsp; DESIGNING FOR HUMAN &nbsp;·&nbsp; BUILDING FOR BRAND &nbsp;·&nbsp; CRAFTING EXPERIENCES &nbsp;·&nbsp;</span>
+        <span aria-hidden="true">DESIGNING FOR HUMAN &nbsp;·&nbsp; BUILDING FOR BRAND &nbsp;·&nbsp; CRAFTING EXPERIENCES &nbsp;·&nbsp; DESIGNING FOR HUMAN &nbsp;·&nbsp; BUILDING FOR BRAND &nbsp;·&nbsp; CRAFTING EXPERIENCES &nbsp;·&nbsp;</span>
+      </div>
+    </div>
+
+    <p class="hero-sub reveal-up" style="--d:0.7s">BUILDING FOR BRAND</p>
+
+    <a href="#portfolio" class="hero-cta reveal-up" style="--d:0.85s">
+      <span>View my work</span>
+      <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+
+    <div class="hero-stats reveal-up" style="--d:1s">
+      <div class="stat"><span class="stat-n">3+</span><span class="stat-l">Years Exp.</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-n">40+</span><span class="stat-l">Projects</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-n">20+</span><span class="stat-l">Happy Clients</span></div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section class="services" id="services">
+    <div class="section-divider">
+      <span class="divider-line"></span>
+      <span class="divider-label">COLLABORATIONS &amp; BRAND EXPERIENCE</span>
+      <span class="divider-line"></span>
+    </div>
+
+    <div class="services-header reveal-up">
+      <h2>What I Do</h2>
+      <p>Turning complex problems into elegant digital experiences</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal-up" style="--d:0.1s">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="10" width="36" height="28" rx="4" stroke="currentColor" stroke-width="2"/><path d="M6 18h36" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="14" r="1.5" fill="currentColor"/><circle cx="18" cy="14" r="1.5" fill="currentColor"/><path d="M16 28l4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>UI/UX Design</h3>
+        <p>End-to-end product design from wireframes to pixel-perfect high-fidelity prototypes. I craft interfaces that users love to use.</p>
+        <div class="service-tags"><span>Figma</span><span>Prototyping</span><span>Research</span></div>
+      </div>
+
+      <div class="service-card reveal-up" style="--d:0.2s">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="6" width="26" height="36" rx="3" stroke="currentColor" stroke-width="2"/><rect x="18" y="12" width="26" height="30" rx="3" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2"/><path d="M10 16h14M10 22h10M10 28h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Landing Pages</h3>
+        <p>High-converting, visually striking landing pages for startups, products and brands that compel visitors to take action.</p>
+        <div class="service-tags"><span>Conversion</span><span>Branding</span><span>Web</span></div>
+      </div>
+
+      <div class="service-card reveal-up" style="--d:0.3s">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="12" y="4" width="24" height="40" rx="4" stroke="currentColor" stroke-width="2"/><path d="M20 8h8M24 38a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" stroke="currentColor" stroke-width="2"/><rect x="16" y="14" width="16" height="18" rx="2" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3>Mobile Apps</h3>
+        <p>Intuitive mobile experiences designed for iOS and Android. From fintech to lifestyle apps — user-centred every step of the way.</p>
+        <div class="service-tags"><span>iOS</span><span>Android</span><span>UX</span></div>
+      </div>
+
+      <div class="service-card reveal-up" style="--d:0.4s">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="8" width="40" height="32" rx="4" stroke="currentColor" stroke-width="2"/><path d="M4 16h40" stroke="currentColor" stroke-width="2"/><rect x="10" y="22" width="12" height="12" rx="2" stroke="currentColor" stroke-width="2"/><path d="M28 24h10M28 30h7M28 36h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Dashboards</h3>
+        <p>Data-rich enterprise dashboards that transform complexity into clarity. Analytics, metrics and KPIs presented with elegance.</p>
+        <div class="service-tags"><span>Analytics</span><span>Enterprise</span><span>Data Viz</span></div>
+      </div>
+
+      <div class="service-card reveal-up" style="--d:0.5s">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/><path d="M24 6v4M24 38v4M6 24h4M38 24h4M10.1 10.1l2.83 2.83M35.07 35.07l2.83 2.83M10.1 37.9l2.83-2.83M35.07 12.93l2.83-2.83" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+        <h3>Brand Identity</h3>
+        <p>Visual identities that communicate who you are at a glance. Logos, colour systems, and design language built for longevity.</p>
+        <div class="service-tags"><span>Logo</span><span>System</span><span>Strategy</span></div>
+      </div>
+
+      <div class="service-card service-card--cta reveal-up" style="--d:0.6s">
+        <div class="service-cta-inner">
+          <p>Have a project in mind?</p>
+          <h3>Let's build it together</h3>
+          <a href="#contact" class="btn-arrow">
+            Start a project
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHY ME ── -->
+  <section class="why-me" id="about">
+    <div class="section-divider">
+      <span class="divider-line"></span>
+      <span class="divider-label">ABOUT ME</span>
+      <span class="divider-line"></span>
+    </div>
+
+    <div class="why-header reveal-up">
+      <h2>Why You Should Choose me?</h2>
+      <p class="why-sub">(You Should... I know what is best for you)</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card reveal-up" style="--d:0.05s">
+        <div class="why-icon">
+          <svg viewBox="0 0 64 64" fill="none"><path d="M32 8C18.7 8 8 18.7 8 32s10.7 24 24 24 24-10.7 24-24S45.3 8 32 8Z" stroke="currentColor" stroke-width="2"/><path d="M32 20v12l8 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="48" cy="16" r="6" fill="currentColor" opacity="0.15" stroke="currentColor" stroke-width="1.5"/><path d="M46 16l1.5 1.5L50 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>One-man-army</h3>
+        <p>I've handled plenty of complex, high-pressure projects solo, so I'm used to generating solutions for even the toughest cases. I've got your back — leave the heavy lifting to me.</p>
+      </div>
+
+      <div class="why-card reveal-up" style="--d:0.1s">
+        <div class="why-icon">
+          <svg viewBox="0 0 64 64" fill="none"><rect x="8" y="12" width="48" height="40" rx="6" stroke="currentColor" stroke-width="2"/><path d="M8 22h48" stroke="currentColor" stroke-width="2"/><path d="M20 36l6 6 18-18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Deadline Killer</h3>
+        <p>UI/UX designer who never misses a deadline. I specialize in creating user-friendly, technically feasible designs that transition seamlessly from concept to code.</p>
+      </div>
+
+      <div class="why-card reveal-up" style="--d:0.15s">
+        <div class="why-icon">
+          <svg viewBox="0 0 64 64" fill="none"><path d="M32 10l5.8 11.7 12.9 1.9-9.35 9.1 2.2 12.8L32 39.7l-11.55 6.1 2.2-12.8L13.3 23.6l12.9-1.9L32 10Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="48" cy="14" r="5" fill="currentColor" opacity="0.15" stroke="currentColor" stroke-width="1.5"/><text x="48" y="18" text-anchor="middle" font-size="8" fill="currentColor">CS</text></svg>
+        </div>
+        <h3>Computer Science Grad</h3>
+        <p>As a CS graduate, I create visually appealing interfaces that are technically feasible, anticipating implementation challenges to ensure every concept is practical to build.</p>
+      </div>
+
+      <div class="why-card reveal-up" style="--d:0.2s">
+        <div class="why-icon">
+          <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="20" stroke="currentColor" stroke-width="2"/><path d="M22 32c0-5.5 4.5-10 10-10M32 52c11 0 20-9 20-20" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.4"/><path d="M26 28l6 8 10-14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Problem Solver at Heart</h3>
+        <p>I'm fuelled by complex problems — it's what gets me up in the morning. In web designing, I live for the "How do I build that?" moment and the process of turning challenges into reality.</p>
+      </div>
+
+      <div class="why-card reveal-up" style="--d:0.25s">
+        <div class="why-icon">
+          <svg viewBox="0 0 64 64" fill="none"><rect x="8" y="16" width="48" height="32" rx="4" stroke="currentColor" stroke-width="2"/><path d="M8 24h48M20 16v4M44 16v4M16 34h8M28 34h8M40 34h8M16 42h4M24 42h4M32 42h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Master in Scheduling</h3>
+        <p>I'm a CS grad and UI/UX designer dedicated to reliability and quality. I deliver user-friendly designs that are technically feasible and always delivered on time, every time.</p>
+      </div>
+
+      <div class="why-card reveal-up" style="--d:0.3s">
+        <div class="why-icon">
+          <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="24" r="12" stroke="currentColor" stroke-width="2"/><path d="M12 52c0-11 9-20 20-20s20 9 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M24 22l4 4 8-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Nice Human Being</h3>
+        <p>I'm a positive, collaborative communicator. Whether it's solving professional roadblocks or supporting personal growth, I'm dedicated to being an effective and empathetic teammate.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PORTFOLIO ── -->
+  <section class="portfolio" id="portfolio">
+    <div class="section-divider">
+      <span class="divider-line"></span>
+      <span class="divider-label">SELECTED WORK</span>
+      <span class="divider-line"></span>
+    </div>
+
+    <div class="portfolio-header reveal-up">
+      <h2>Selected Work</h2>
+      <p>Here's a sample of my work</p>
+    </div>
+
+    <div class="portfolio-filter reveal-up" style="--d:0.1s">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="websites">Websites</button>
+      <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+      <button class="filter-btn" data-filter="dashboards">Dashboards</button>
+    </div>
+
+    <div class="portfolio-grid" id="portfolioGrid">
+
+      <div class="pcard reveal-up" style="--d:0.05s" data-category="dashboards">
+        <div class="pcard-img pcard-hawy">
+          <div class="pcard-overlay">
+            <span class="pcard-tag">Dashboard</span>
+            <div class="pcard-links">
+              <a href="#" class="pcard-link" aria-label="View project">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="pcard-mockup hawy-mockup">
+            <div class="mock-bar"></div>
+            <div class="mock-content">
+              <div class="mock-sidebar"></div>
+              <div class="mock-main">
+                <div class="mock-chart-area">
+                  <div class="bar" style="height:60%"></div>
+                  <div class="bar" style="height:80%"></div>
+                  <div class="bar" style="height:50%"></div>
+                  <div class="bar" style="height:90%"></div>
+                  <div class="bar" style="height:65%"></div>
+                  <div class="bar" style="height:75%"></div>
+                </div>
+                <div class="mock-heat"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pcard-body">
+          <h3>Hawy</h3>
+          <p>Sports analytics dashboard — player performance metrics &amp; tactical heatmaps</p>
+        </div>
+      </div>
+
+      <div class="pcard reveal-up" style="--d:0.1s" data-category="mobile">
+        <div class="pcard-img pcard-fracta">
+          <div class="pcard-overlay">
+            <span class="pcard-tag">Mobile · Web</span>
+            <div class="pcard-links">
+              <a href="#" class="pcard-link" aria-label="View project">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="pcard-mockup fracta-mockup">
+            <div class="phone-frame">
+              <div class="phone-screen">
+                <div class="phone-header"></div>
+                <div class="phone-card"></div>
+                <div class="phone-stats">
+                  <div class="phone-stat"></div>
+                  <div class="phone-stat"></div>
+                </div>
+                <div class="phone-list">
+                  <div class="phone-item"></div>
+                  <div class="phone-item"></div>
+                  <div class="phone-item"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pcard-body">
+          <h3>Fracta</h3>
+          <p>Real estate fractional ownership platform — ITI graduation project</p>
+        </div>
+      </div>
+
+      <div class="pcard reveal-up" style="--d:0.15s" data-category="websites">
+        <div class="pcard-img pcard-sanaa">
+          <div class="pcard-overlay">
+            <span class="pcard-tag">Website</span>
+            <div class="pcard-links">
+              <a href="#" class="pcard-link" aria-label="View project">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="pcard-mockup sanaa-mockup">
+            <div class="web-frame">
+              <div class="web-nav"></div>
+              <div class="web-hero-block">
+                <div class="web-img"></div>
+                <div class="web-text-block">
+                  <div class="web-headline"></div>
+                  <div class="web-sub"></div>
+                  <div class="web-btn"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pcard-body">
+          <h3>Sana'a</h3>
+          <p>Bridging Egyptian craftsmanship with modern tech — artisan e-commerce platform</p>
+        </div>
+      </div>
+
+      <div class="pcard reveal-up" style="--d:0.2s" data-category="mobile">
+        <div class="pcard-img pcard-anime">
+          <div class="pcard-overlay">
+            <span class="pcard-tag">Mobile App</span>
+            <div class="pcard-links">
+              <a href="#" class="pcard-link" aria-label="View project">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="pcard-mockup anime-mockup">
+            <div class="phone-frame dark-phone">
+              <div class="phone-screen dark-screen">
+                <div class="anime-grid">
+                  <div class="anime-cell"></div>
+                  <div class="anime-cell"></div>
+                  <div class="anime-cell"></div>
+                  <div class="anime-cell"></div>
+                </div>
+                <div class="anime-tab-bar"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pcard-body">
+          <h3>KamaAnime</h3>
+          <p>Community platform for anime fans — night-mode design with social features</p>
+        </div>
+      </div>
+
+      <div class="pcard reveal-up" style="--d:0.25s" data-category="websites">
+        <div class="pcard-img pcard-booking">
+          <div class="pcard-overlay">
+            <span class="pcard-tag">Mobile · Web</span>
+            <div class="pcard-links">
+              <a href="#" class="pcard-link" aria-label="View project">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="pcard-mockup booking-mockup">
+            <div class="field-visual">
+              <div class="field-lines">
+                <div class="field-line"></div>
+                <div class="field-line"></div>
+                <div class="field-circle"></div>
+              </div>
+              <div class="field-info">
+                <div class="field-info-row"></div>
+                <div class="field-info-row"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pcard-body">
+          <h3>Sports Booking</h3>
+          <p>Football &amp; padel court booking app with real-time availability</p>
+        </div>
+      </div>
+
+      <div class="pcard reveal-up" style="--d:0.3s" data-category="dashboards">
+        <div class="pcard-img pcard-ecom">
+          <div class="pcard-overlay">
+            <span class="pcard-tag">E-commerce</span>
+            <div class="pcard-links">
+              <a href="#" class="pcard-link" aria-label="View project">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="pcard-mockup ecom-mockup">
+            <div class="web-frame">
+              <div class="web-nav dark-nav"></div>
+              <div class="ecom-products">
+                <div class="ecom-card"></div>
+                <div class="ecom-card"></div>
+                <div class="ecom-card"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pcard-body">
+          <h3>E-Commerce Design</h3>
+          <p>Luxury minimal e-commerce designs for freelance clients on Mostaql</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="portfolio-more reveal-up">
+      <p>take a look! I'll tell you a secret... I have a lot more cool stuff!<br>If you want to see, just follow me here.</p>
+      <div class="social-row">
+        <a href="https://linkedin.com" target="_blank" rel="noopener" class="soc-btn" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://behance.net" target="_blank" rel="noopener" class="soc-btn" aria-label="Behance">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 1.2.836 1.870 2.406 1.870.723 0 1.345-.282 1.618-.826h3.76zm-7.27-3.8h3.938c-.135-1.2-.893-1.76-1.96-1.76-1.01 0-1.7.526-1.978 1.76zM7.17 12.46H4v3.76h3.51c1.52 0 2.59-.52 2.59-1.9 0-1.26-.95-1.86-2.93-1.86zm.05-4.48H4V11h2.9c1.35 0 2.29-.5 2.29-1.54 0-1.04-.87-1.48-1.97-1.48zm8.95 1.82V7h-7v2h7z"/></svg>
+        </a>
+        <a href="https://dribbble.com" target="_blank" rel="noopener" class="soc-btn" aria-label="Dribbble">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm6.605 4.61a8.502 8.502 0 0 1 1.93 5.314c-.281-.054-3.101-.629-5.943-.271-.065-.141-.12-.293-.184-.445a25.424 25.424 0 0 0-.564-1.236c3.145-1.28 4.577-3.124 4.761-3.362zM12 3.475c2.17 0 4.154.814 5.662 2.148-.152.216-1.443 1.941-4.48 3.08-1.399-2.57-2.95-4.675-3.189-5A8.687 8.687 0 0 1 12 3.475zm-3.633.803a53.896 53.896 0 0 1 3.167 4.935c-3.992 1.063-7.517 1.04-7.896 1.04a8.581 8.581 0 0 1 4.729-5.975zM3.453 12.01v-.26c.37.01 4.512.065 8.775-1.215.25.477.477.965.694 1.453-.109.033-.228.065-.336.098-4.404 1.42-6.747 5.303-6.942 5.629a8.522 8.522 0 0 1-2.19-5.705zM12 20.547a8.482 8.482 0 0 1-5.239-1.8c.152-.315 1.888-3.656 6.703-5.337.022-.01.033-.01.054-.022a35.32 35.32 0 0 1 1.823 6.475 8.4 8.4 0 0 1-3.341.684zm4.761-1.465c-.086-.52-.542-3.015-1.659-6.084 2.679-.423 5.022.271 5.314.369a8.468 8.468 0 0 1-3.655 5.715z"/></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="soc-btn" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+        </a>
+        <a href="https://mostaql.com" target="_blank" rel="noopener" class="soc-btn" aria-label="Mostaql">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact" id="contact">
+    <div class="contact-bg-orbs">
+      <div class="orb orb-c1"></div>
+      <div class="orb orb-c2"></div>
+    </div>
+
+    <div class="contact-inner">
+      <div class="contact-header reveal-up">
+        <h2>Lets Design Together</h2>
+        <p>Let's collaborate and bring your ideas to life. Reach out through any of these channels</p>
+      </div>
+
+      <div class="contact-channels reveal-up" style="--d:0.15s">
+        <a href="https://linkedin.com" class="channel-btn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://behance.net" class="channel-btn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 1.2.836 1.870 2.406 1.870.723 0 1.345-.282 1.618-.826h3.76zm-7.27-3.8h3.938c-.135-1.2-.893-1.76-1.96-1.76-1.01 0-1.7.526-1.978 1.76zM7.17 12.46H4v3.76h3.51c1.52 0 2.59-.52 2.59-1.9 0-1.26-.95-1.86-2.93-1.86zm.05-4.48H4V11h2.9c1.35 0 2.29-.5 2.29-1.54 0-1.04-.87-1.48-1.97-1.48zm8.95 1.82V7h-7v2h7z"/></svg>
+          Behance
+        </a>
+        <a href="https://mostaql.com" class="channel-btn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          Mostaql
+        </a>
+        <a href="https://khamsat.com" class="channel-btn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Khamsat
+        </a>
+      </div>
+
+      <div class="contact-divider reveal-up" style="--d:0.25s">
+        <span class="divider-line"></span>
+        <span class="divider-label">OR REACH ME USING EMAIL NOW</span>
+        <span class="divider-line"></span>
+      </div>
+
+      <form class="contact-form reveal-up" style="--d:0.35s" id="contactForm">
+        <div class="form-group">
+          <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          <textarea name="message" id="message" placeholder="Enter Your Message" rows="1" required></textarea>
+        </div>
+        <button type="submit" class="form-submit">
+          <span>Contact Me</span>
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <nav class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About me</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact me</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="soc-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://behance.net" target="_blank" rel="noopener" aria-label="Behance" class="soc-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 1.2.836 1.870 2.406 1.870.723 0 1.345-.282 1.618-.826h3.76zm-7.27-3.8h3.938c-.135-1.2-.893-1.76-1.96-1.76-1.01 0-1.7.526-1.978 1.76zM7.17 12.46H4v3.76h3.51c1.52 0 2.59-.52 2.59-1.9 0-1.26-.95-1.86-2.93-1.86zm.05-4.48H4V11h2.9c1.35 0 2.29-.5 2.29-1.54 0-1.04-.87-1.48-1.97-1.48zm8.95 1.82V7h-7v2h7z"/></svg>
+        </a>
+        <a href="https://dribbble.com" target="_blank" rel="noopener" aria-label="Dribbble" class="soc-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm6.605 4.61a8.502 8.502 0 0 1 1.93 5.314c-.281-.054-3.101-.629-5.943-.271-.065-.141-.12-.293-.184-.445a25.424 25.424 0 0 0-.564-1.236c3.145-1.28 4.577-3.124 4.761-3.362zM12 3.475c2.17 0 4.154.814 5.662 2.148-.152.216-1.443 1.941-4.48 3.08-1.399-2.57-2.95-4.675-3.189-5A8.687 8.687 0 0 1 12 3.475zm-3.633.803a53.896 53.896 0 0 1 3.167 4.935c-3.992 1.063-7.517 1.04-7.896 1.04a8.581 8.581 0 0 1 4.729-5.975zM3.453 12.01v-.26c.37.01 4.512.065 8.775-1.215.25.477.477.965.694 1.453-.109.033-.228.065-.336.098-4.404 1.42-6.747 5.303-6.942 5.629a8.522 8.522 0 0 1-2.19-5.705zM12 20.547a8.482 8.482 0 0 1-5.239-1.8c.152-.315 1.888-3.656 6.703-5.337.022-.01.033-.01.054-.022a35.32 35.32 0 0 1 1.823 6.475 8.4 8.4 0 0 1-3.341.684zm4.761-1.465c-.086-.52-.542-3.015-1.659-6.084 2.679-.423 5.022.271 5.314.369a8.468 8.468 0 0 1-3.655 5.715z"/></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="soc-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+        </a>
+        <a href="https://mostaql.com" target="_blank" rel="noopener" aria-label="Mostaql" class="soc-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </a>
+      </div>
+
+      <div class="footer-contact-info">
+        <span>
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.5"/><polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="1.5"/></svg>
+          omarmkamal96@gmail.com
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.7a16 16 0 0 0 6 6l.96-.87a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.5"/></svg>
+          +1024588059
+        </span>
+      </div>
+
+      <p class="footer-copy">Designed by @Omar Kamal — UI/UX Designer</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M18 15l-6-6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
